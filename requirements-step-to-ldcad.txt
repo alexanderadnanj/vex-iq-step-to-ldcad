@@ -1,0 +1,2 @@
+cadquery==2.7.0
+trimesh==4.12.2

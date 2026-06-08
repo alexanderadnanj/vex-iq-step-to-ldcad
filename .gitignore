@@ -1,0 +1,16 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.step2ldraw-venv/
+
+# macOS
+.DS_Store
+
+# Generated converter outputs
+*.stl
+*_ldcad.dat
+*_ldcad.ldr
